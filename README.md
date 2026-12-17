@@ -9,7 +9,7 @@ app/src/main/AndroidManifest.xml
     gradle.propertiesname: Build APK
 on: [push, workflow_dispatch]
 jobs:
-  build:<img width="960" height="960" alt="1000002750" src="https://github.com/user-attachments/assets/c991abe8-836d-4cd2-975e-f0e1e06b26b6" />
+  build:<img width="960" height="960" alt="1000002750" src="https://github.com/user-attachments/assets/c991abe8-836d-4cd2-975e-f0e1e06b26b6" /
 
     runs-on: ubuntu-latest
     steps:
